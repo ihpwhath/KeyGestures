@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyGestures</string>
+    <string name="xposed_description">双击电源键切换手电筒（拦截系统双击开相机）；息屏时双击音量下键启动安全相机。</string>
+</resources>
